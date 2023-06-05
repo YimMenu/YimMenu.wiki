@@ -6,6 +6,9 @@ This guide is made for beginners advanced users won't really have a lot of to le
 
  - [Winget](#winget)
  - [Git](#git)
+
+## Table Of Contents
+
  - [C++ Desktop Development](#c-desktop-development)
  - [Cloning YimMenu](#cloning-yimmenu)
  - [Choose your preferred IDE](#choose-your-preferred-ide)
