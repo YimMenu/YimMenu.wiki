@@ -79,7 +79,7 @@ Visual Studio Community 2022 should already be installed if you followed the abo
 
 ### Visual Studio Code
 
-If your preferred IDE is Visual Studio Code then click [here](VSC.md).
+If your preferred IDE is Visual Studio Code then click [here](Using-Visual-Studio-Code).
 
 ### No IDE or CLI
 
@@ -120,7 +120,8 @@ Visual Studio Code should then prompt you to generate the CMake project, allow i
 After that has finished you should be good to go and start compiling YimMenu.
 
 At the bottom of your IDE you should have the following things:
-![VS Code Build Options](img/vsc-build.png)
+![VS Code Build Options](https://github.com/YimMenu/YimMenu/assets/24669514/73478b0e-f832-4127-bda6-3a29bff96923)
+
 
 Try match your IDE with what you see in the above screenshot after which you can press the Build button.
 Or alternatively you can also press `F7` to start a build in Visual Studio Code.
